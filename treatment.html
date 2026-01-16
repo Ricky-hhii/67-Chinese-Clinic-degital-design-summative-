@@ -3,24 +3,30 @@
         <title>Six Seven Chinese Clinic</title>
         <link href="main.css" rel="stylesheet" />
         <style>
-
-
-            section{
-                display:grid;
-                grid-template-columns: repeat(12,1fr);
+            .container {
+                display: grid;
+                grid-template-columns: 6fr 3fr 3fr;
+                gap: 20px;
+                align-items: stretch;
+            }
+            section {
                 border: 2px solid black;
                 padding: 15px;
+                display: flex;
+                flex-direction: column;
             }
-            
             section img {
-                grid-column: span 12;
                 width: 100%;
+                flex: 1;
+                object-fit: cover;
             }
-            section h2, section hr, section p {
-                grid-column: span 12;
-                text-align: center;
-                width:100%;
+            section hr {
+                border: none;
+                border-top: 1px solid black;
+                margin: 10px 0;
             }
+            h2{text-align: center;}
+            p{text-align: center;}
         </style>
     </head>
     <body>
@@ -41,6 +47,7 @@
         <main>
             <h1>Treatments We Provide</h1>
             <p>Here are the relaxing treatments you will find at 67 Chinese Medicine Clinic</p>
+            <div class="container">
             <section>
                 <img src="image/visit.jpg" >
                 <hr>
@@ -59,6 +66,7 @@
                 <h2>Massage Therapy</h2>
                 <p>NT$800 (1 Hour)</p>
             </section>
+            </div>
         </main>
         <footer>
             &copy; 2026 Six Seven Chinese Clinic | Developed by Ricky
