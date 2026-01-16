@@ -1,0 +1,10 @@
+header { background-color:darkgreen; padding:15px; color:white; display:flex; position:sticky; top:0; box-shadow: 0 4px 8px black;}
+ .logo { text-align:left; flex:1;}
+ .logo-text { border:5px ridge white; font-size:20px; padding:5px 15px; width:fit-content}
+header #slogan { text-align:center; flex:2; color:aquamarine; font-size:32px;}
+header #menu { text-align:right; flex:1; }
+header #menu a { margin:0 5px; color:white; text-decoration:none; transition:color(0.3s);}
+header #menu a:hover{ color:chartreuse}
+main { padding:30px 100px; background-color:beige;}
+main h1 { color: red; margin-bottom:30px; text-align: center;}
+footer { padding:30px; background-color:black; color:white; text-align:center;}

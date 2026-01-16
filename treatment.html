@@ -1,0 +1,67 @@
+<html>
+    <head>
+        <title>Six Seven Chinese Clinic</title>
+        <link href="main.css" rel="stylesheet" />
+        <style>
+
+
+            section{
+                display:grid;
+                grid-template-columns: repeat(12,1fr);
+                border: 2px solid black;
+                padding: 15px;
+            }
+            
+            section img {
+                grid-column: span 12;
+                width: 100%;
+            }
+            section h2, section hr, section p {
+                grid-column: span 12;
+                text-align: center;
+                width:100%;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <div class="logo">
+                <div class="logo-text">
+                67CC
+                </div>
+            </div>
+            <div id="slogan">Find Your Heaven in Six Seven</div>
+            <div id="menu">
+                <a href="index.html">Home</a>
+                <a href="schedule.html">Schedule</a>
+                <a href="treatments.html">Treatments</a>
+                <a href="reflection.html">Reflection</a>
+            </div>
+        </header>
+        <main>
+            <h1>Treatments We Provide</h1>
+            <p>Here are the relaxing treatments you will find at 67 Chinese Medicine Clinic</p>
+            <section>
+                <img src="image/visit.jpg" >
+                <hr>
+                <h2>Clinic Visit</h2>
+                <p>NT$100 per visit</p>
+            </section>
+            <section>
+                <img src="image/acupuncture.jpg" >
+                <hr>
+                <h2>Acupuncture</h2>
+                <p>NT$200 per visit</p>
+            </section>
+            <section>
+                <img src="image/massage.jpg" >
+                <hr>
+                <h2>Massage Therapy</h2>
+                <p>NT$800 (1 Hour)</p>
+            </section>
+        </main>
+        <footer>
+            &copy; 2026 Six Seven Chinese Clinic | Developed by Ricky
+        </footer>
+    </body>
+</html>
